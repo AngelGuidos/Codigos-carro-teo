@@ -1,0 +1,6 @@
+# Programa TinyVM para carrito
+# Formato: MNEMONIC arg1 arg2
+
+AVANZAR 0 0
+ACELERAR 0 0
+HALT 0 0
